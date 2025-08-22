@@ -1,0 +1,1 @@
+worker: php KinoBotim1.php
